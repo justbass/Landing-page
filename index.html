@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Siswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div class="login-container" id="loginPage">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button onclick="login()">Masuk</button>
+  </div>
+
+  <!-- LANDING PAGE -->
+  <div class="container hidden" id="mainPage">
+    <nav>
+      <h1>Portofolio Saya</h1>
+      <button onclick="toggleTheme()">🌙</button>
+    </nav>
+
+    <section class="profile">
+      <img src="fotokalian.jpg" alt="fotokalian.jpg">
+      <h2>Muhammad Salman Abdillah</h2>
+      <p><strong>Kelas 12 & Jurusan Tjkt</strong></p>
+      <p class="desc">
+        Saya adalah siswa yang tertarik pada dunia teknologi dan pengembangan web.
+      </p>
+      <button onclick="hubungiSaya()">Hubungi Saya</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
